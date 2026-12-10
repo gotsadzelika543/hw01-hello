@@ -1,14 +1,14 @@
 # hw01-hello
 my first JavaScript project.
-## how to run
-run the program using Node.js:
+## How to run
+Run the program using Node.js:
+'''bash
 node hello.js
+'''
 
 ## Description 
-this program prints three massages to the console.
-##Enviroment
-Node.js version:
-node -v
-Git version:
-git --version
+this program prints three messages to the console.
+## Enviroment
+Node.js version:22.16.0
+Git version:2.56.1
 
